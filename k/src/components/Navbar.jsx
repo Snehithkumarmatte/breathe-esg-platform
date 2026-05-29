@@ -1,0 +1,1 @@
+export default function Navbar(){return <div className="bg-white shadow p-4 text-2xl font-bold text-green-700">Breathe ESG</div>}
